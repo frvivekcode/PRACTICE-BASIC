@@ -1,0 +1,25 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+main{
+    background-image: url(https://i.pinimg.com/1200x/33/a7/f2/33a7f295f1912d142604a43b1bfba367.jpg);
+    height: 100%;
+    background-size: cover;
+    width: 100%;
+    /* color: rgba(255, 255, 255, 0.562); */
+    color: transparent;
+}
+
+h1{
+    font-size: 100px;
+background-image: url(https://imgs.search.brave.com/nW9sgONOtzlzpHB_0TLsExJwvBmQBrGFbeiAXwhnrIM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YTEuZ2lwaHkuY29t/L21lZGlhL3YxLlky/bGtQVGM1TUdJM05q/RXhNR3hrTm0xaWRU/QnViamRqYkRVeGMy/MTZZMk40WlhkeWFH/WmxPSG94ZW5sak5E/QTBjVGM1ZUNabGNE/MTJNVjluYVdaelgz/TmxZWEpqYUNaamRE/MW4vOU1KNjVPV3Zy/TklYbk9pTkVrL2dp/cGh5LmdpZg.gif);  
+background-size: cover;
+background-clip: text; 
+-webkit-text-stroke: 1px white;
+}

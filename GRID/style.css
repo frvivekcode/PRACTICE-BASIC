@@ -1,0 +1,81 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    gap: 10px;
+    padding: 10px 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 40% 30% 30%;
+    grid-template-areas: "box1 box1 box1 box2"
+                         "box3 box4 box4 box4"
+                         "box5 box6 box7 box8";
+}
+#box1{
+    background-image: url(https://i.pinimg.com/736x/9d/6b/af/9d6baf6d9fbc4aa810f9f78b8f42616a.jpg);
+    
+    grid-area: box1;
+}
+#box2{
+    background-image: url(https://i.pinimg.com/736x/84/40/ff/8440ffdd81ac0b249bcd95a26c2965a9.jpg);
+    grid-area: box2;
+
+}
+#box3{
+    background-image: url(https://i.pinimg.com/736x/3e/d2/de/3ed2de4106984e85df9f46cdad84566e.jpg);
+    grid-area: box3;
+
+}
+#box4{
+    background-image: url(https://i.pinimg.com/1200x/c6/13/08/c61308bda3c735448000e22a715fb18c.jpg);
+    grid-area: box4;
+
+}
+#box5{
+    grid-area: box5;
+   background-image: url(https://i.pinimg.com/736x/c9/4b/8f/c94b8f6d7917e218e2494ef8dda9873c.jpg);
+}
+#box6{
+    background-image: url(https://i.pinimg.com/1200x/55/42/13/554213d847abfa10de6a40455fb28081.jpg);
+    grid-area: box6;
+}
+#box7{
+    background-image: url(https://i.pinimg.com/1200x/a0/3a/aa/a03aaa2f292cf90e4d75d7fe977ee3d5.jpg);
+    grid-area: box7;
+}
+#box8{
+    background-image: url(https://i.pinimg.com/1200x/1a/9a/86/1a9a86dc51d75229f51d8b5295b14127.jpg);
+    grid-area: box8;
+}
+ 
+.box{
+    border: 1px solid black;
+    border-radius: 5px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+@media (max-width:600px) {
+    main{
+         height: 100%;
+    width: 100%;
+    gap: 10px;
+    padding: 10px 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    grid-template-rows: 1fr 20% 1fr 20% 20%;
+    grid-template-areas: "box1 box1 "
+                         "box2 box3"
+                         "box4 box4"
+                         "box5 box6"
+                         "box7 box8";
+    }
+}
